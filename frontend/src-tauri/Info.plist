@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Zip needs your microphone to write down what you say in meetings.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Zip records the sound of your meetings. He never records your screen.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Zip needs to hear the other people in your meetings, so he can write down what they say.</string>
+    <key>com.apple.security.device.audio-input</key>
+    <true/>
+</dict>
+</plist>
